@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Plugin/">
+    <Project Path="src/Plugin/StreamDeckCountdownTimer.Plugin/StreamDeckCountdownTimer.Plugin.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StreamDeckCountdownTimer.Tests/StreamDeckCountdownTimer.Tests.csproj" />
+  </Folder>
+</Solution>
