@@ -1,0 +1,56 @@
+{
+  "Name": "Countdown Timer",
+  "Author": "aatmmr",
+  "Description": "A countdown timer plugin with customizable layouts, sound alerts, and support for durations up to 48 hours.",
+  "Version": "1.0.0",
+  "Icon": "Assets/Icons/plugin-icon",
+  "UUID": "com.aatmmr.countdowntimer",
+  "Category": "Countdown Timer",
+  "CategoryIcon": "Assets/Icons/category-icon",
+  "CodePath": "StreamDeckCountdownTimer.Plugin.dll",
+  "PropertyInspectorPath": "property-inspector/index.html",
+  "DefaultWindowSize": [500, 650],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.0"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Countdown Timer",
+      "UUID": "com.aatmmr.countdowntimer.action",
+      "Icon": "Assets/Icons/action-icon",
+      "Tooltip": "Set and control countdown timer with dial",
+      "SupportedInMultiActions": false,
+      "Controllers": ["Encoder"],
+      "Encoder": {
+        "TriggerDescription": {
+          "Rotate": "Adjust time",
+          "Push": "Start/Stop timer",
+          "Touch": "Reset timer",
+          "LongTouch": "Open settings"
+        },
+        "layout": "$X1"
+      },
+      "States": [
+        {
+          "Image": "Assets/Icons/timer-stopped",
+          "Name": "Stopped"
+        },
+        {
+          "Image": "Assets/Icons/timer-running",
+          "Name": "Running"
+        }
+      ]
+    }
+  ]
+}

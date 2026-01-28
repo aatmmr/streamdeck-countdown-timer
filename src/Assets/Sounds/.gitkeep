@@ -1,0 +1,17 @@
+# Sounds Directory
+
+This directory contains alert sound files for the Stream Deck Countdown Timer.
+
+## Sound Files
+
+Place your custom alert sound files here. Supported formats:
+- MP3
+- WAV
+- OGG
+
+Example files:
+- `default-alert.mp3` - Default alert sound when timer completes
+- `beep.wav` - Simple beep sound
+- `chime.mp3` - Chime sound
+
+Sounds should be short (1-3 seconds) for quick alerts.

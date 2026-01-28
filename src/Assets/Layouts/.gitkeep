@@ -1,0 +1,15 @@
+# Layouts Directory
+
+This directory contains layout template files for the Stream Deck Countdown Timer.
+
+## Layout Templates
+
+Layout templates define the visual appearance of the countdown timer on the Stream Deck display.
+
+Layouts can include:
+- Custom background images
+- Color schemes
+- Font styles and sizes
+- Display formatting
+
+Templates should be compatible with Stream Deck's layout system.

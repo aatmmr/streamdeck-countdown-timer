@@ -1,0 +1,13 @@
+# Icons Directory
+
+This directory contains plugin icons for the Stream Deck Countdown Timer.
+
+## Required Icons
+
+- `plugin-icon.png` - Main plugin icon
+- `category-icon.png` - Category icon in Stream Deck marketplace
+- `action-icon.png` - Action icon for the countdown timer action
+- `timer-stopped.png` - Icon displayed when timer is stopped
+- `timer-running.png` - Icon displayed when timer is running
+
+Icons should be in PNG format with appropriate sizes for Stream Deck display.
